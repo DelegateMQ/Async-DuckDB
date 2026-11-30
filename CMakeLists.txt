@@ -11,7 +11,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 # Project name and language
-project(Async-DuckDB VERSION 1.0 LANGUAGES C CXX)
+project(Async-DuckDB VERSION 1.0.0 LANGUAGES C CXX)
 
 # ------------------------------------------------------------------------------
 # 1. DelegateMQ Configuration
