@@ -19,7 +19,7 @@
 // @author David Lafreniere
 // @date 2026
 
-#include "DelegateMQ.h"
+#include "delegate-mq/DelegateMQ.h"
 #include "DuckDB/async_duckdb.hpp"
 #include "UnitTest/async_duckdb_ut.h"
 #include "Examples/Examples.h"

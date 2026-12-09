@@ -3,7 +3,7 @@
 // David Lafreniere, Jan 2026
 
 #include "async_duckdb.hpp"
-#include "DelegateMQ.h"
+#include "delegate-mq/DelegateMQ.h"
 #include <future>
 #include <tuple>
 #include <stdexcept>

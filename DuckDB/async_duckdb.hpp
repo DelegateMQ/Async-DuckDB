@@ -22,7 +22,7 @@
 #define ASYNC_DUCKDB_H
 
 #include "duckdb.hpp"
-#include "DelegateMQ.h" 
+#include "delegate-mq/DelegateMQ.h" 
 #include <future>
 #include <memory>
 #include <string>
